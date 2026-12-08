@@ -2,7 +2,7 @@
 
 Residente em Inteligência Artificial no **Instituto Eldorado** e bolsista da trilha de IA e Análise de Dados do **Geração Caldeira 2026**, em Porto Alegre (RS). Vim do Jornalismo (UFPA) e estudo Sistemas de Informação na Unisinos.
 
-Em 2026 passei a maior parte do tempo com dados reais e incompletos, APIs em Python e projetos em equipe que precisavam funcionar de verdade, com usuário, teste e prazo. Me interessa tecnologia aplicada a problemas ambientais e sociais, feita com dados abertos e software livre.
+Em 2026 passei a maior parte do tempo com dados reais e incompletos, APIs em Python e projetos em equipe que precisavam funcionar de verdade, com usuário, teste e prazo. 
 
 ## Projetos de 2026
 
