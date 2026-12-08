@@ -75,4 +75,4 @@ Fui repórter no Jornal do Comércio e na UFPA, produtora na TV Cultura do Pará
 
 [LinkedIn](https://www.linkedin.com/in/adrielly-ara%C3%BAjo-444106207) · adriellyaraujoxs@gmail.com
 
-Português (nativo) · Inglês (avançado) · Espanhol (intermediário)
+Português (nativo) · Inglês (avançado) 
